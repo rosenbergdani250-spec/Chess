@@ -1,0 +1,12 @@
+{{ with .Params.cards }}
+<section class="section cards-section" aria-label="{{ T "offersLabel" }}">
+  <div class="container card-grid">
+    {{ range . }}
+    <article class="card">
+      <h2>{{ .title }}</h2>
+      <p>{{ .text }}</p>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

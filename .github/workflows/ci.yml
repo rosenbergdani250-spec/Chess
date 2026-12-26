@@ -1,0 +1,25 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Hugo installieren und Prüfsumme verifizieren
+        run: |
+          curl --fail --silent --show-error --location --output /tmp/hugo_extended_0.173.1_linux-amd64.tar.gz https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_extended_0.173.1_linux-amd64.tar.gz
+          echo '0cc7262712d5e0da6a391c2d50d5aad54c49a7a42cb5e26c34a0ff7621eb3ab7  /tmp/hugo_extended_0.173.1_linux-amd64.tar.gz' | sha256sum --check
+          cd /tmp
+          tar -xzf hugo_extended_0.173.1_linux-amd64.tar.gz hugo
+          echo /tmp >> "$GITHUB_PATH"
+      - name: Website bauen
+        run: hugo --gc --minify --baseURL "https://chess.example/" --destination "$RUNNER_TEMP/public" --cacheDir "$RUNNER_TEMP/cache" --noBuildLock --panicOnWarning
+      - name: Website prüfen
+        run: python3 tests/test_site.py "$RUNNER_TEMP/public" "https://chess.example"

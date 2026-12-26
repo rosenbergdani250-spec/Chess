@@ -1,0 +1,25 @@
+{{ $pages := where .Site.RegularPages "Params.showInNav" true }}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ T "homeLink" }}">
+      <span class="brand-mark" aria-hidden="true">♞</span>
+      <span>{{ .Site.Title }}</span>
+    </a>
+    <nav class="main-nav" aria-label="{{ T "mainNavigation" }}">
+      <ul>
+        {{ range sort $pages "Params.navWeight" }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .Params.navLabel | default .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+    <details class="language-switcher">
+      <summary aria-label="{{ T "languageNavigation" }}"><span aria-hidden="true">◎</span> {{ .Language.Label }}</summary>
+      <div class="language-menu">
+        <span class="language-menu-label">{{ T "languageNavigation" }}</span>
+        {{ range .AllTranslations }}
+        <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $.Language.Lang }} aria-current="true"{{ end }}>{{ .Language.Label }}</a>
+        {{ end }}
+      </div>
+    </details>
+  </div>
+</header>

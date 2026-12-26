@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article>
+  <header class="page-hero">
+    <div class="container narrow">
+      {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.intro }}<p class="page-intro">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+  {{ partial "cards.html" . }}
+  {{ with .Params.image }}
+  <figure class="container content-figure">
+    <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
+  </figure>
+  {{ end }}
+  <section class="section">
+    <div class="container prose">
+      {{ .Content }}
+      {{ if eq .File.BaseFileName "booking" }}{{ partial "booking.html" . }}{{ end }}
+      {{ if eq .File.BaseFileName "contact" }}{{ partial "contact.html" . }}{{ end }}
+    </div>
+  </section>
+</article>
+{{ if .Params.showCta }}{{ partial "cta.html" . }}{{ end }}
+{{ end }}

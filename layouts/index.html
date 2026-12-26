@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ $booking := index (where .Site.RegularPages "File.BaseFileName" "booking") 0 }}
+{{ $lessons := index (where .Site.RegularPages "File.BaseFileName" "lessons") 0 }}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.intro }}<p class="hero-intro">{{ . }}</p>{{ end }}
+      <div class="button-row">
+        <a class="button button-primary" href="{{ $booking.RelPermalink }}">{{ T "ctaBooking" }}</a>
+        <a class="button button-secondary" href="{{ $lessons.RelPermalink }}">{{ T "ctaLessons" }}</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="{{ "images/chessboard.svg" | relURL }}" alt="" width="640" height="520">
+    </div>
+  </div>
+</section>
+{{ partial "cards.html" . }}
+<section class="section">
+  <div class="container prose">{{ .Content }}</div>
+</section>
+{{ if .Params.showCta }}{{ partial "cta.html" . }}{{ end }}
+{{ end }}

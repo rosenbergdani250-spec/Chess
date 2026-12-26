@@ -1,0 +1,147 @@
+backend:
+  name: github
+  repo: rosenbergdani250-spec/Chess
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+local_backend: true
+publish_mode: editorial_workflow
+media_folder: static/images/uploads
+public_folder: /images/uploads
+logo_url: /images/logo.svg
+locale: de
+i18n:
+  structure: multiple_folders
+  locales: [es, en, fr, de, it]
+  default_locale: es
+collections:
+  - name: settings
+    label: Einstellungen
+    files:
+      - name: general
+        label: Allgemein
+        file: data/settings.yaml
+        fields:
+          - label: Name
+            name: teacherName
+            widget: string
+          - label: E-Mail
+            name: email
+            widget: string
+            required: false
+          - label: Stadt
+            name: city
+            widget: string
+          - label: Zeitzone
+            name: timezone
+            widget: string
+            default: America/Havana
+          - label: Cal.com-URL
+            name: calcomUrl
+            widget: string
+            required: false
+            hint: "Vollständige HTTPS-Adresse des öffentlichen Buchungskalenders"
+          - label: Online-Buchung aktivieren
+            name: bookingEnabled
+            widget: boolean
+            default: false
+  - name: pages
+    label: Seiten
+    folder: content
+    extension: md
+    format: frontmatter
+    create: true
+    i18n: true
+    identifier_field: title
+    summary: "{{title}}"
+    editor:
+      preview: false
+    fields:
+      - label: Titel
+        name: title
+        widget: string
+        i18n: true
+      - label: Beschreibung für Suchmaschinen
+        name: description
+        widget: text
+        i18n: true
+      - label: Übertitel
+        name: eyebrow
+        widget: string
+        i18n: true
+        required: false
+      - label: Einleitung
+        name: intro
+        widget: text
+        i18n: true
+        required: false
+      - label: Bezeichnung im Hauptmenü
+        name: navLabel
+        widget: string
+        i18n: true
+        required: false
+      - label: Position im Hauptmenü
+        name: navWeight
+        widget: number
+        value_type: int
+        default: 99
+        i18n: duplicate
+        required: false
+      - label: Im Hauptmenü anzeigen
+        name: showInNav
+        widget: boolean
+        default: false
+        i18n: duplicate
+        required: false
+      - label: Bezeichnung in der Fußzeile
+        name: footerLabel
+        widget: string
+        i18n: true
+        required: false
+      - label: Position in der Fußzeile
+        name: footerWeight
+        widget: number
+        value_type: int
+        default: 99
+        i18n: duplicate
+        required: false
+      - label: In der Fußzeile anzeigen
+        name: showInFooter
+        widget: boolean
+        default: false
+        i18n: duplicate
+        required: false
+      - label: Kontaktaufforderung anzeigen
+        name: showCta
+        widget: boolean
+        default: true
+        i18n: duplicate
+        required: false
+      - label: Karten
+        name: cards
+        widget: list
+        i18n: true
+        required: false
+        collapsed: true
+        fields:
+          - label: Titel
+            name: title
+            widget: string
+          - label: Text
+            name: text
+            widget: text
+      - label: Bild
+        name: image
+        widget: image
+        i18n: duplicate
+        required: false
+      - label: Alternativer Bildtext
+        name: imageAlt
+        widget: string
+        i18n: true
+        required: false
+      - label: Inhalt
+        name: body
+        widget: markdown
+        i18n: true
+        required: false

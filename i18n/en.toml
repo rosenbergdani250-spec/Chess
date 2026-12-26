@@ -1,0 +1,48 @@
+[skipToContent]
+other = "Skip to content"
+[mainNavigation]
+other = "Main navigation"
+[languageNavigation]
+other = "Select language"
+[homeLink]
+other = "Go to homepage"
+[footerNavigation]
+other = "Legal links"
+[rightsReserved]
+other = "All rights reserved."
+[offersLabel]
+other = "Lesson offerings"
+[ctaTitle]
+other = "Ready for your first game?"
+[ctaText]
+other = "Tell me your level and what you want to improve. I’ll suggest the right first step."
+[ctaBooking]
+other = "Book a lesson"
+[ctaLessons]
+other = "View lessons & prices"
+[ctaContact]
+other = "Send a message"
+[bookingPanelTitle]
+other = "Book your lesson"
+[bookingExternalHint]
+other = "The Cal.com calendar will open. The provider’s privacy policy applies there."
+[openCalendar]
+other = "Open calendar on Cal.com"
+[bookingSoon]
+other = "Online booking is being prepared. Send me a message to arrange a time."
+[timezoneLabel]
+other = "Time zone"
+[contactPanelTitle]
+other = "Direct contact"
+[emailMe]
+other = "Send an email"
+[contactSoon]
+other = "The email address will be added soon. In the meantime, please use the booking calendar."
+[locationLabel]
+other = "Location"
+[notFoundTitle]
+other = "Page not found"
+[notFoundText]
+other = "The page you are looking for does not exist or has moved."
+[backHome]
+other = "Back to homepage"
