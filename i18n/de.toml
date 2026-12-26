@@ -1,0 +1,48 @@
+[skipToContent]
+other = "Zum Inhalt springen"
+[mainNavigation]
+other = "Hauptnavigation"
+[languageNavigation]
+other = "Sprache auswählen"
+[homeLink]
+other = "Zur Startseite"
+[footerNavigation]
+other = "Rechtliche Links"
+[rightsReserved]
+other = "Alle Rechte vorbehalten."
+[offersLabel]
+other = "Unterrichtsangebot"
+[ctaTitle]
+other = "Bereit für deine nächste Partie?"
+[ctaText]
+other = "Erzähl mir von deinem Niveau und deinen Zielen. Ich schlage dir den passenden ersten Schritt vor."
+[ctaBooking]
+other = "Stunde buchen"
+[ctaLessons]
+other = "Kurse & Preise ansehen"
+[ctaContact]
+other = "Nachricht schreiben"
+[bookingPanelTitle]
+other = "Stunde buchen"
+[bookingExternalHint]
+other = "Der Kalender von Cal.com wird geöffnet. Dort gilt die Datenschutzerklärung des Anbieters."
+[openCalendar]
+other = "Kalender bei Cal.com öffnen"
+[bookingSoon]
+other = "Die Online-Buchung wird gerade eingerichtet. Schreib mir, damit wir einen Termin abstimmen können."
+[timezoneLabel]
+other = "Zeitzone"
+[contactPanelTitle]
+other = "Direkter Kontakt"
+[emailMe]
+other = "E-Mail schreiben"
+[contactSoon]
+other = "Die E-Mail-Adresse wird noch ergänzt. Nutze bis dahin bitte den Buchungskalender."
+[locationLabel]
+other = "Ort"
+[notFoundTitle]
+other = "Seite nicht gefunden"
+[notFoundText]
+other = "Die gesuchte Seite existiert nicht oder wurde verschoben."
+[backHome]
+other = "Zurück zur Startseite"

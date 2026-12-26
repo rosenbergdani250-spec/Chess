@@ -1,0 +1,59 @@
+baseURL = "http://localhost:1313/"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+disableAliases = true
+disableDefaultSiteRedirect = true
+title = "Chess"
+enableRobotsTXT = true
+disableKinds = ["section", "taxonomy", "term", "RSS"]
+timeZone = "America/Havana"
+
+[params]
+  description = "Persönlicher Schachunterricht in Kuba und online."
+
+[languages]
+  [languages.es]
+    locale = "es-CU"
+    label = "Español"
+    title = "Ajedrez con [NAME]"
+    weight = 1
+    contentDir = "content/es"
+    [languages.es.params]
+      description = "Clases personales de ajedrez en Cuba y online para niños, jóvenes y adultos."
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    title = "Chess with [NAME]"
+    weight = 2
+    contentDir = "content/en"
+    [languages.en.params]
+      description = "Personal chess lessons in Cuba and online for children, teenagers and adults."
+  [languages.fr]
+    locale = "fr-FR"
+    label = "Français"
+    title = "Échecs avec [NAME]"
+    weight = 3
+    contentDir = "content/fr"
+    [languages.fr.params]
+      description = "Cours particuliers d’échecs à Cuba et en ligne pour les enfants, les adolescents et les adultes."
+  [languages.de]
+    locale = "de-DE"
+    label = "Deutsch"
+    title = "Schach mit [NAME]"
+    weight = 4
+    contentDir = "content/de"
+    [languages.de.params]
+      description = "Persönlicher Schachunterricht in Kuba und online für Kinder, Jugendliche und Erwachsene."
+  [languages.it]
+    locale = "it-IT"
+    label = "Italiano"
+    title = "Scacchi con [NAME]"
+    weight = 5
+    contentDir = "content/it"
+    [languages.it.params]
+      description = "Lezioni personali di scacchi a Cuba e online per bambini, ragazzi e adulti."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false

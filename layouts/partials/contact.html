@@ -1,0 +1,11 @@
+{{ $settings := hugo.Data.settings }}
+<section class="panel" aria-labelledby="contact-panel-title">
+  <h2 id="contact-panel-title">{{ T "contactPanelTitle" }}</h2>
+  {{ if $settings.email }}
+  <p><a class="button button-primary" href="{{ printf "mailto:%s" $settings.email }}">{{ T "emailMe" }}</a></p>
+  <p class="meta">{{ $settings.email }}</p>
+  {{ else }}
+  <p>{{ T "contactSoon" }}</p>
+  {{ end }}
+  {{ with $settings.city }}<p class="meta">{{ T "locationLabel" }}: {{ . }}</p>{{ end }}
+</section>

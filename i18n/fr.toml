@@ -1,0 +1,48 @@
+[skipToContent]
+other = "Aller au contenu"
+[mainNavigation]
+other = "Navigation principale"
+[languageNavigation]
+other = "Choisir la langue"
+[homeLink]
+other = "Aller à l’accueil"
+[footerNavigation]
+other = "Liens juridiques"
+[rightsReserved]
+other = "Tous droits réservés."
+[offersLabel]
+other = "Offre de cours"
+[ctaTitle]
+other = "Prêt pour votre prochaine partie ?"
+[ctaText]
+other = "Parlez-moi de votre niveau et de vos objectifs. Je vous proposerai la première étape adaptée."
+[ctaBooking]
+other = "Réserver un cours"
+[ctaLessons]
+other = "Voir les cours et tarifs"
+[ctaContact]
+other = "Envoyer un message"
+[bookingPanelTitle]
+other = "Réservez votre cours"
+[bookingExternalHint]
+other = "Le calendrier Cal.com va s’ouvrir. La politique de confidentialité du fournisseur s’applique sur ce service."
+[openCalendar]
+other = "Ouvrir le calendrier sur Cal.com"
+[bookingSoon]
+other = "La réservation en ligne est en préparation. Écrivez-moi pour convenir d’un horaire."
+[timezoneLabel]
+other = "Fuseau horaire"
+[contactPanelTitle]
+other = "Contact direct"
+[emailMe]
+other = "Envoyer un e-mail"
+[contactSoon]
+other = "L’adresse e-mail sera bientôt ajoutée. En attendant, utilisez le calendrier de réservation."
+[locationLabel]
+other = "Lieu"
+[notFoundTitle]
+other = "Page introuvable"
+[notFoundText]
+other = "La page recherchée n’existe pas ou a été déplacée."
+[backHome]
+other = "Retour à l’accueil"

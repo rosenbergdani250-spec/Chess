@@ -1,0 +1,12 @@
+{{ $settings := hugo.Data.settings }}
+{{ $bookingReady := and $settings.bookingEnabled (strings.HasPrefix $settings.calcomUrl "https://") }}
+<section class="panel" aria-labelledby="booking-panel-title">
+  <h2 id="booking-panel-title">{{ T "bookingPanelTitle" }}</h2>
+  {{ if $bookingReady }}
+  <p>{{ T "bookingExternalHint" }}</p>
+  <p><a class="button button-primary" href="{{ $settings.calcomUrl }}" rel="external noopener noreferrer">{{ T "openCalendar" }}</a></p>
+  {{ else }}
+  <p>{{ T "bookingSoon" }}</p>
+  {{ end }}
+  {{ with $settings.timezone }}<p class="meta">{{ T "timezoneLabel" }}: <code>{{ . }}</code></p>{{ end }}
+</section>

@@ -1,0 +1,4 @@
+Decap CMS 3.20.0
+Quelle: https://www.npmjs.com/package/decap-cms/v/3.20.0
+Bundle: decap-cms.js
+Lizenz: MIT; siehe decap-cms.LICENSE.txt und decap-cms.BUNDLED-LICENSES.txt

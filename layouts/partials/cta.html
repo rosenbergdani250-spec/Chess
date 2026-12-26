@@ -1,0 +1,14 @@
+{{ $booking := index (where .Site.RegularPages "File.BaseFileName" "booking") 0 }}
+{{ $contact := index (where .Site.RegularPages "File.BaseFileName" "contact") 0 }}
+<section class="cta">
+  <div class="container cta-inner">
+    <div>
+      <h2>{{ T "ctaTitle" }}</h2>
+      <p>{{ T "ctaText" }}</p>
+    </div>
+    <div class="button-row">
+      <a class="button button-light" href="{{ $booking.RelPermalink }}">{{ T "ctaBooking" }}</a>
+      <a class="button button-outline-light" href="{{ $contact.RelPermalink }}">{{ T "ctaContact" }}</a>
+    </div>
+  </div>
+</section>

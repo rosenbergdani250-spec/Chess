@@ -1,0 +1,6 @@
+teacherName: "[NAME]"
+email: ""
+city: "[CITY]"
+timezone: "America/Havana"
+calcomUrl: ""
+bookingEnabled: false

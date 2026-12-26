@@ -1,0 +1,22 @@
+{{ $legal := where .Site.RegularPages "Params.showInFooter" true }}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="{{ .Site.Home.RelPermalink }}">
+        <span class="brand-mark" aria-hidden="true">♞</span>
+        <span>{{ .Site.Title }}</span>
+      </a>
+      <p>{{ hugo.Data.settings.city }}</p>
+    </div>
+    <nav aria-label="{{ T "footerNavigation" }}">
+      <ul class="footer-links">
+        {{ range sort $legal "Params.footerWeight" }}
+        <li><a href="{{ .RelPermalink }}">{{ .Params.footerLabel | default .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© {{ hugo.Data.settings.teacherName }}. {{ T "rightsReserved" }}</p>
+  </div>
+</footer>

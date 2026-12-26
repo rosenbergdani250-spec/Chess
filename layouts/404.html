@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container prose centered">
+    <p class="eyebrow">404</p>
+    <h1>{{ T "notFoundTitle" }}</h1>
+    <p>{{ T "notFoundText" }}</p>
+    <a class="button button-primary" href="{{ .Site.Home.RelPermalink }}">{{ T "backHome" }}</a>
+  </div>
+</section>
+{{ end }}
